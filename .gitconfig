@@ -47,8 +47,6 @@
 	path = ~/.config/git/op-config
 [include]
 	path = ~/.config/git/signing
-[include]
-	path = ~/.config/git/signing.local
 [alias]
 	sigs = log --format='%C(auto)%h %G? %ae %ce %s'
 	signed = "!f() { git log --format='%C(auto)%h %G? %ae %ce %s' \"$@\" | awk '$2 ~ /^[GU]$/'; }; f"
