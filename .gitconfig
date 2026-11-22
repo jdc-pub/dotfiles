@@ -47,3 +47,5 @@
 	path = ~/.config/git/op-config
 [include]
 	path = ~/.config/git/signing
+[include]
+	path = ~/.config/git/signing.local
